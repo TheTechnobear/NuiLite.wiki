@@ -52,7 +52,7 @@ this is fun, you can construct patches where you use midi controllers connect to
 
 
 
-# If you want Supercollider, why not just use Norns ?
+### If you want Supercollider, why not just use Norns ?
 its an obvious question...  the answer is simple - if thats what you want, then go-ahead,
 
 Im providing **choice** , no more , no less!
