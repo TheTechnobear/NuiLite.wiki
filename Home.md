@@ -1,3 +1,4 @@
+# Orac, Sidekick and Pure Data for Norns
 These are 3 related projects  :
 - Orac - Pure Data based Modular Sync
 - Sidekick - a utility to allow for application switching on Norns
