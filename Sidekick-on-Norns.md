@@ -110,14 +110,13 @@ if you want a different type of module, scroll to top to '..' and select, to tra
 
 
 ### Other notes
-- if your are a Monome Norns owner, Id also love to get some feedback from you, and hear your thoughts , see [this post](https://llllllll.co/t/orac-sidekick-and-pure-data-for-norns/26198/75?u=thetechnobear)
-
 - Using VNC for remote editing of PD, see [this post](https://llllllll.co/t/orac-sidekick-and-pure-data-for-norns/26198/66?u=thetechnobear)
 
 - Advanced Midi setup
 midi should work 'out of the box' for most controllers.
 however, you can edit post-patch.sh, to form additional/custom midi connection
 I cover many related topics in a post/video over at [C&G forum](https://forum.critterandguitari.com/t/how-to-advanced-midi-setup-3-1) 
+
 - Advanced Configuration/Setup 
 Norns / Fates are currently built on Raspbian. I think that the Blokas (guys behind PiSound) forum is one of the best forums for information about setting up/using rPI for musical use - they are also super responsive ... so if want to do something , [check out their forum](https://community.blokas.io)
   
