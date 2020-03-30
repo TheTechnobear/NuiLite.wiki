@@ -25,3 +25,11 @@ note: module selection
 modules are categories into groups, 
 when you enter the menu,  it initially has the current module selected, 
 if you want a different type of module, scroll to top to '..' and select, to traverse hierarchy.
+
+
+
+### more info
+
+[Orac wiki](https://github.com/TheTechnobear/Orac/wiki) - early days, but a place for the community to help document Orac.
+
+
