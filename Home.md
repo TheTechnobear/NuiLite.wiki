@@ -6,14 +6,13 @@ These are 3 related projects  :
 
 [my YouTube showing Sidekick and Orac on Norns](https://youtu.be/Ukzc3W_lcjk)
 
-### Status
-Release 0.2.0 
+Status: Release 0.2.0 
 
 [Installing and Updating Sidekick, Orac etc](https://github.com/TheTechnobear/NuiLite/wiki/Install-Updates)
 
 [Using Orac on Norns](https://github.com/TheTechnobear/NuiLite/wiki/Orac-on-Norns)
 
-### Known Issues (0.2.0-1)
+#### Known Issues (0.2.0-1)
 
 - some PD patches having initial screen overwritten by 'Launching "
 this is caused by the new paint optimisation, now fixed in dev
@@ -31,12 +30,8 @@ not sure why, Ive got a preinst script which is suppose to backup ~/sidekick, bu
 
 ### Requirements
 
-DIY Norns
-Factory Norns 
-
-
-
-
+- DIY Norns e.g. FATES
+- Factory Norns 
 
 ### Using Sidekick
 
@@ -48,7 +43,7 @@ to activate sidekick ,  press all 3 buttons at the same time for 5 seconds
 
 after this a list of applications and 'actions' for sidekick will appear,
 
-use ENC 1 to select, and button 1 to select the action/application.
+use ENC 1 to select, and button 1 to select the action/directories/application.
 
 #### additional notes:
 - you may add new applications to launch in ~/sidekick/system, and pure data patches in ~/sidekick/patches
