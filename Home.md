@@ -39,8 +39,6 @@ not sure why, Ive got a preinst script which is suppose to backup ~/sidekick, bu
 
 
 ### Other notes
-- Using VNC for remote editing of PD, see [this post](https://llllllll.co/t/orac-sidekick-and-pure-data-for-norns/26198/66?u=thetechnobear)
-
 - Advanced Midi setup
 midi should work 'out of the box' for most controllers.
 however, you can edit post-patch.sh, to form additional/custom midi connection
