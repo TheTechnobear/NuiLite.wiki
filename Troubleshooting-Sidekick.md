@@ -40,3 +40,11 @@ if you edit your sidekick.json file, and sidekick stops booting you can get back
 ````
 cp /usr/local/sidekick/sidekick.json ~/sidekick
 ````
+
+# anything not covered here?
+
+then post on the lines forum, on the topic
+[Orac, Sidekick, Pure Data and SC for Norns](https://llllllll.co/t/orac-sidekick-pure-data-and-sc-for-norns)
+
+perhaps the community can help, 
+I also check regularly - though I don't have much time, so I appreciate you checking this wiki for answers first.
