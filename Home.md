@@ -8,7 +8,7 @@ These are 3 related projects  :
 
 Status: Release 0.2.0 
 
-[Installing and Updating Sidekick, Orac etc](https://github.com/TheTechnobear/NuiLite/wiki/Install-Updates)
+[Installing and Updating Sidekick, Orac etc](https://github.com/TheTechnobear/NuiLite/wiki/Install-and-Updating)
 
 [Using Sidekick on Norns(https://github.com/TheTechnobear/NuiLite/wiki/Using-Sidekick)
 
