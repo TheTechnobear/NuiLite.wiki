@@ -26,3 +26,7 @@ simple:
 ensure your norns is connected to your local network via wifi, and that it has connection to the internet.
 - in Sidekick, select 'Check for updates' from the menu 
 this will then automatically update whatever components are needed to be updated.
+
+note: updating will currently delete the ~/sidekick folder, so please backup your patches before doing an update.
+(this is a 'known issue')
+
