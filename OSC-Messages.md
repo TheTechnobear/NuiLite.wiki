@@ -41,7 +41,7 @@ gCircle -  clr,  x,  y,  r
 
 gFilledCircle -  clr,  x,  y,  r
 
-Line -  clr,  x1,  y1,  x2,  y2
+gLine -  clr,  x1,  y1,  x2,  y2
 
 gRectangle -  clr,  x,  y,  w,  h
 
