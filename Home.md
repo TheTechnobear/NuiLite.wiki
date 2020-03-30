@@ -10,7 +10,11 @@ Status: Release 0.2.0
 
 [Installing and Updating Sidekick, Orac etc](https://github.com/TheTechnobear/NuiLite/wiki/Install-Updates)
 
+[Using Sidekick on Norns(https://github.com/TheTechnobear/NuiLite/wiki/Using-Sidekick)
+
 [Using Orac on Norns](https://github.com/TheTechnobear/NuiLite/wiki/Orac-on-Norns)
+
+[Adding new patches](https://github.com/TheTechnobear/NuiLite/wiki/Adding-new-patches)
 
 #### Known Issues (0.2.0-1)
 
@@ -32,26 +36,6 @@ not sure why, Ive got a preinst script which is suppose to backup ~/sidekick, bu
 
 - DIY Norns e.g. FATES
 - Factory Norns 
-
-### Using Sidekick
-
-Sidekick runs quietly in the background, until you 'activate' it
-
-to activate sidekick ,  press all 3 buttons at the same time for 5 seconds
-
-(note: activating sidekick will quit the current active application)
-
-after this a list of applications and 'actions' for sidekick will appear,
-
-use ENC 1 to select, and button 1 to select the action/directories/application.
-
-#### additional notes:
-- you may add new applications to launch in ~/sidekick/system, and pure data patches in ~/sidekick/patches
-- when the norns first boots up, sidekick will start the last application that you used (or norns when first run), however if you hold down BUT 1, this will prevent this, and instead bring up the menu.
--  sidekick has a preference file where a defaults can be altered (e.g time to activate)
-
-
-[Orac on Norns]
 
 
 ### Other notes
