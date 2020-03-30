@@ -4,13 +4,21 @@ These are 3 related projects  :
 - Sidekick - a utility to allow for application switching on Norns
 - NuiLite - a C++ and Pure Data (external) for developing standalone apps.
 
-https://youtu.be/Ukzc3W_lcjk
+[my YouTube showing Sidekick and Orac on Norns](https://youtu.be/Ukzc3W_lcjk)
+
+
 
 
 ### Status
-Release
+Release 0.2.0 
 
-### Known issues
+### Known Issues (0.2.0-1)
+
+- some PD patches having initial screen overwritten by 'Launching "
+this is caused by the new paint optimisation, now fixed in dev
+- Upgrading sidekick, removes existing patches
+so backup ~/sidekick before upgrade
+not sure why, Ive got a preinst script which is suppose to backup ~/sidekick, but apt does not appear to be calling it!
 
 ### Change Log
 - 0.2.0-1 - OSC support, Supercollider support, patch sub-directories, details   [see this post](https://llllllll.co/t/orac-sidekick-and-pure-data-for-norns/26198/317?u=thetechnobear)
@@ -84,13 +92,6 @@ NuiLite - https://github.com/TheTechnobear/NuiLite   (master branch)
 (includes Sidekick and Pure Data External)
 
 
-### Known Issues (0.2.0-1)
-
-- some PD patches having initial screen overwritten by 'Launching "
-this is caused by the new paint optimisation, now fixed in dev
-- Upgrading sidekick, removes existing patches
-so backup ~/sidekick before upgrade
-not sure why, Ive got a preinst script which is suppose to backup ~/sidekick, but apt does not appear to be calling it!
 
 ### Upcoming features 
 
