@@ -1,5 +1,14 @@
 In the unlikely event that you have an issue with sidekick, here are some tips
 
+# default patch hanging on loading
+you should still be able to get back to the sidekick menu,  but if you cannot for some reason, then
+reboot norns, and whilst it boots hold down button 1 (top left) 
+this will prevent the 'default' patch loading, and bring you to the sidekick menu
+
+loading any other patch, will now make it the default.
+
+(if you don't want to load patches by default on startup see sidekick.json details) 
+
 # log files
 
 ````
