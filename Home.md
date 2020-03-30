@@ -13,48 +13,20 @@ Release
 ### Known issues
 
 ### Change Log
-0.2.0-1 - OSC support, Supercollider support, patch sub-directories, details   [see this post](https://llllllll.co/t/orac-sidekick-and-pure-data-for-norns/26198/317?u=thetechnobear)
-0.1.95 - New install procedure for all, MEC cpu optimised, 'check for updates' feature 
-0.1.93 - New install procedure
-0.1.92 -  Factory norns only experimental release, download from DROPBOX, see details below
-0.1.91 - Dixed for rPI3 fates board, reduce error logging on 3 enc norns
-0.1.90 - Initial beta
+- 0.2.0-1 - OSC support, Supercollider support, patch sub-directories, details   [see this post](https://llllllll.co/t/orac-sidekick-and-pure-data-for-norns/26198/317?u=thetechnobear)
+- 0.1.95 - New install procedure for all, MEC cpu optimised, 'check for updates' feature 
+- 0.1.93 - New install procedure
+- 0.1.92 - Factory norns only experimental release, download from DROPBOX, see details below
+- 0.1.91 - Fixed for rPI3 fates board, reduce error logging on 3 enc norns
+- 0.1.90 - Initial beta
 
 ### Requirements
 
 DIY Norns
 Factory Norns 
 
-### Installation 
-Installing orac/sidekick/pure data for the first time:
-a) network connection
-ensure your norns is connected to your local network via wifi, and that it has connection to the internet.
-
-b) log in to Norns
-```
-ssh we@norns.local (password: sleep) 
-```
-c) run the installer
-copy n' paste the following command to your norns, and press enter
-```
-sudo curl https://thetechnobear.github.io/apt-norns/install.sh | sh
-```
-
-Thats it your done, subsequent updates can be done directly from Sidekick (see below).
 
 
-note: if you installed orac/sidekick using the old method of copying files to the norns, you should use this 'first time install' procedure too.
-
-### Updates to Orac/Sidekick 
-when you would like to update Orac and Sidekick, you can do this directly from Sidekick
-simple:
-
-- network connection
-ensure your norns is connected to your local network via wifi, and that it has connection to the internet.
-- in Sidekick, select 'Check for updates' from the menu 
-this will then automatically update whatever components are needed to be updated.
-
-----
 
 
 ### Using Sidekick
