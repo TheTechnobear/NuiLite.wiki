@@ -6,11 +6,12 @@ These are 3 related projects  :
 
 [my YouTube showing Sidekick and Orac on Norns](https://youtu.be/Ukzc3W_lcjk)
 
-
-
-
 ### Status
 Release 0.2.0 
+
+[Installing and Updating Sidekick, Orac etc](https://github.com/TheTechnobear/NuiLite/wiki/Install-Updates)
+
+
 
 ### Known Issues (0.2.0-1)
 
