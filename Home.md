@@ -50,16 +50,6 @@ I cover many related topics in a post/video over at [C&G forum](https://forum.cr
 Norns / Fates are currently built on Raspbian. I think that the Blokas (guys behind PiSound) forum is one of the best forums for information about setting up/using rPI for musical use - they are also super responsive ... so if want to do something , [check out their forum](https://community.blokas.io)
   
 
-### more info
-- [Orac wiki](https://github.com/TheTechnobear/Orac/wiki) 
-early days, but a place for the community to help document Orac.
-
-### Additional Downloads
-
-### Demo Pure Data apps featured in video 
-SimplePd - https://patchstorage.com/simple-demo-patch-for-norns/
-PolyPd - https://patchstorage.com/polypd-for-norns/
-
 ### Source code
 
 Orac - https://github.com/TheTechnobear/Orac  (dev branch)
@@ -88,8 +78,6 @@ it be nice to show currently input/output levels, and some indication of midi ac
 
 -------------
 
-Generally I consider this a kind of 'BETA', in that Id like to see what people make of it, how useful it is...
-I know of a couple of minor issues in Orac/MEC, which I'll fix in next few days, but hopefully some feedback from the beta can guide a few things.
 
 Testing : 
 Im using the fantastic 'FATES' DIY norns as detailed in [this thread](https://llllllll.co/t/fates-a-diy-norns-dac-board-for-raspberry-pi/22999).
