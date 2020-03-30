@@ -15,7 +15,9 @@ These are 3 related projects  :
 
 [Adding new patches](https://github.com/TheTechnobear/NuiLite/wiki/Adding-new-patches)
 
-**Status: Release 0.2.0 **
+
+#### Status: Release 0.2.0 
+
 
 
 #### Known Issues (0.2.0-1)
