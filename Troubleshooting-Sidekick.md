@@ -1,10 +1,28 @@
-In the unlikely event that you have an issue with sidekick
+In the unlikely event that you have an issue with sidekick, here are some tips
 
-you can get the log files using
+# log files
 
 ````
 journalctl -u sidekick
 ````
+
+# restarting sidekick from cmd line
+````
+sudo systemctl restart sidekick
+````
+
+# stopping sidekick from cmd line
+````
+sudo systemctl stopping sidekick
+````
+
+# running sidekick manually 
+note: make sure you stop sidekick service first (see above)
+````
+cd ~/sidekick
+/usr/local/sidekick/sidekick
+````
+
 
 
 # Editing sidekick.json, wont boot
