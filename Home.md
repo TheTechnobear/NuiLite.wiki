@@ -82,7 +82,7 @@ it be nice to show currently input/output levels, and some indication of midi ac
 
 
 Testing : 
-Im using the fantastic 'FATES' DIY norns as detailed in [this thread](https://llllllll.co/t/fates-a-diy-norns-dac-board-for-raspberry-pi/22999).
+Im using the fantastic 'FATES' DIY norns as detailed in [this lines thread](https://llllllll.co/t/fates-a-diy-norns-dac-board-for-raspberry-pi/22999).
 I see no reason that is shouldn't work on a standard norns (and i have tested the 3 encoder form)
 
 Note: 
