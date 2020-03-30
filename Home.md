@@ -11,7 +11,7 @@ Release 0.2.0
 
 [Installing and Updating Sidekick, Orac etc](https://github.com/TheTechnobear/NuiLite/wiki/Install-Updates)
 
-
+[Using Orac on Norns](https://github.com/TheTechnobear/NuiLite/wiki/Orac-on-Norns)
 
 ### Known Issues (0.2.0-1)
 
