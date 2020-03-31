@@ -13,3 +13,8 @@ this works for when sidekick used, (so norns.target is disable)
 it also continues to work, if sidekick is uninstalled …
 (as norns-jack is started thru the norns.target, as is the cases with other norns platforms)
 
+## Revert Fix
+if for some reason you want to 'revert' this fix, simply enter:
+````
+sudo ln -s /etc/systemd/system/norns-jack.service /etc/systemd/system/multi-user.target.wants/
+````
