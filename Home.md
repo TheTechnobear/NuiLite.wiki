@@ -16,17 +16,15 @@ These are 3 related projects  :
 [Adding new patches](https://github.com/TheTechnobear/NuiLite/wiki/Adding-new-patches)
 
 
-#### Status: Release 0.2.0 
+### Status: Release 0.2.0 
 
+### Requirements
 
+- DIY Norns e.g. FATES
+- Monome DIY norns shield 
+- Monome Norns 
 
-#### Known Issues (0.2.0-1)
-
-- some PD patches having initial screen overwritten by 'Launching "
-this is caused by the new paint optimisation, now fixed in dev
-- Upgrading sidekick, removes existing patches
-so backup ~/sidekick before upgrade
-not sure why, Ive got a preinst script which is suppose to backup ~/sidekick, but apt does not appear to be calling it!
+note: Monome DIY norns shield requires small workaround (see shield page for details)
 
 ### Change Log
 - 0.2.0-1 - OSC support, Supercollider support, patch sub-directories, details   [see this post](https://llllllll.co/t/orac-sidekick-and-pure-data-for-norns/26198/317?u=thetechnobear)
@@ -36,13 +34,15 @@ not sure why, Ive got a preinst script which is suppose to backup ~/sidekick, bu
 - 0.1.91 - Fixed for rPI3 fates board, reduce error logging on 3 enc norns
 - 0.1.90 - Initial beta
 
-### Requirements
+#### Known Issues (0.2.0-1)
+- Monome DIY norns shield requires small workaround (see shield page for details)
+- some PD patches having initial screen overwritten by 'Launching "
+this is caused by the new paint optimisation, now fixed in dev
+- Upgrading sidekick, removes existing patches
+so backup ~/sidekick before upgrade
+not sure why, Ive got a preinst script which is suppose to backup ~/sidekick, but apt does not appear to be calling it!
 
-- DIY Norns e.g. FATES
-- Monome DIY norns shield 
-- Monome Norns 
 
-note: currently Monome DIY norns shield requires small workaround, shield page for details
 
 
 ### Other notes
