@@ -1,6 +1,7 @@
 ## Issue
 on norns.shield (only, not full fat norn, nor fates) norns-jackd, is getting started by multi-user.target.wants - this is odd, since on other version of norns, it doesn’t it gets started by ‘norns.target’ - we don’t know if this is an intentional change or not.
 
+this is only applicable for the Monome Norns DIY Shield, its not needed for FATES, or full-fat norns
 
 ## Fix
 the ‘fix’ (workaround?) is simple:
