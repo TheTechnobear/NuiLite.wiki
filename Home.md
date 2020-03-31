@@ -39,8 +39,10 @@ not sure why, Ive got a preinst script which is suppose to backup ~/sidekick, bu
 ### Requirements
 
 - DIY Norns e.g. FATES
-- Monome DIY norns shield
+- Monome DIY norns shield 
 - Monome Norns 
+
+note: currently Monome DIY norns shield requires small workaround, shield page for details
 
 
 ### Other notes
