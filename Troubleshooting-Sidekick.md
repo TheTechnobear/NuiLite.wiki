@@ -33,6 +33,13 @@ cd ~/sidekick
 ````
 
 
+# sidekick not starting, or osc not working
+sidekick listens by default udp port /3001 for osc 
+you can check if sidekick is listening, or if another process has the 'grabbed' the port using
+````
+ps auxwww -q `fuser 3001/udp`
+````
+this tells you the details of the process (if any) using port 3001
 
 # Editing sidekick.json, wont boot
 
