@@ -32,7 +32,7 @@ on your desktop/laptop:
 
 ### getting Pure Data to launch on your desktop/laptop screen
 
-ok,so vnc is up n' running, 
+ok, so vnc is up n' running, 
 but now we want sidekick to throw pure data onto our laptop screen.
 
 to do this, we need to start sidekick, in a session on our vnc client.
@@ -56,7 +56,7 @@ now lets start it in that terminal window:
 cd ~sidekick
 /usr/local/sidekick/sidekick 
 ````
-do NOT close this terminal windows !
+do NOT close this terminal window !
 
 now when you start a pd patch it will appear on your vnc display 
 
