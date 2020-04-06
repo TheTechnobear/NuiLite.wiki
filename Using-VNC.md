@@ -8,23 +8,38 @@ on norns:
 sudo apt-get install realvnc-vnc-server jwm
 ````
 
-then you can create a small bash script
-`~/sidekick/System/startvnc.sh`
+so, now we need to get a script onto the sidekick menu
 
-contents of ~/sidekick/System/startvnc.sh
+first we create a directory to hold the script
+````
+mkdir -p ~/sidekick/system/StartVNC
+````
+
+now we need to place a file (aka script) called 'run.sh' , in that new directory so 
+`~/sidekick/system/StartVNC/run.sh`
+
+the contents of ~/sidekick/system/StartVNC/run.sh , should just be
 ````
 vncserver
 ````
 
-you can now use, startvnc on norns menu, when you need to use VNC clients
+now we need to give sidekick permission to run this script
+````
+chmod +x ~/sidekick/system/StartVNC/run.sh 
+````
+
+thats it, do 'Refresh Menu' in sidekick, and up it will come.
+
+now you can use  StartVNC on norns menu, when you need to use VNC clients
 (this will also work on std norns, as we are not using raspi-config)
 
 
 ## using VNC
 you need a (I recommend use realvnc) vnc client on mac/pc
 
+- so first we need to use that 'StartVNC' option , you created above
 
-on your desktop/laptop:
+now, on your desktop/laptop:
 - start vnc client
 - connect to norns.local:5901
 
