@@ -77,5 +77,16 @@ now when you start a pd patch it will appear on your vnc display
 
 viola, we now have a vnc server, client that you can use PD with
 
+## advanced config
+(only do after you have the basics above working ;) 
 
+if you wish to change the size of the vnc desktop you can add -geometry to the vncserver command 
+e.g. 
 
+edit ~/sidekick/system/StartVNC/run.sh
+and change to
+````
+vncserver -geometry 1920x1080
+````
+
+note: obviously larger desktops = more network bandwidth !
